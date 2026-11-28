@@ -288,16 +288,16 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "🙃   A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+            "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
             "homepage": "https://ohmyz.sh",
             "id": 291137,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-27T23:53:32Z",
-            "open_issues": 136,
+            "last_commit": "2026-11-28T22:03:57Z",
+            "open_issues": 112,
             "owner": "ohmyzsh",
             "repo": "ohmyzsh",
-            "stars": 190872,
+            "stars": 190854,
             "topics": [
               "cli",
               "cli-app",
@@ -545,7 +545,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:16:04.098Z",
+    "last_updated": "2026-11-28T22:37:37.485Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Vagrant resources, plugins, tutorials and other nice things.",
