@@ -19,7 +19,7 @@
             "open_issues": 760,
             "owner": "hashicorp",
             "repo": "vagrant",
-            "stars": 27244,
+            "stars": 27245,
             "topics": [
               "automation",
               "ruby",
@@ -97,7 +97,7 @@
             "open_issues": 760,
             "owner": "hashicorp",
             "repo": "vagrant",
-            "stars": 27244,
+            "stars": 27245,
             "topics": [
               "automation",
               "ruby",
@@ -293,11 +293,11 @@
             "id": 291137,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-28T22:03:57Z",
+            "last_commit": "2026-11-29T17:09:44Z",
             "open_issues": 112,
             "owner": "ohmyzsh",
             "repo": "ohmyzsh",
-            "stars": 190854,
+            "stars": 190902,
             "topics": [
               "cli",
               "cli-app",
@@ -545,7 +545,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:37:37.485Z",
+    "last_updated": "2026-11-29T22:55:02.280Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Vagrant resources, plugins, tutorials and other nice things.",
